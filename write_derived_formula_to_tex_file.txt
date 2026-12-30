@@ -21,12 +21,16 @@ printf(stream,"\\begin{document}~%")$
 printf(stream,"~%")$
 printf(stream,"This is the formula for f:~%")$
 printf(stream,"~%")$
-/* tex(my_formula,false) writes the TeX formula to output */
-printf(stream,tex(F(x),false))$ 
+/* tex1(my_formula) creates the TeX formula, without the $$ that tex(my_formula,false) puts around it */
+printf(stream,"\\begin{equation}~%")$
+printf(stream,tex1(F(x)))$
+printf(stream,"~%\\end{equation}~%")$
 printf(stream,"~%")$
 printf(stream,"This is the formula for the derivative of f:~%")$
 printf(stream,"~%")$
-printf(stream,tex(G(x),false))$ 
+printf(stream,"\\begin{equation}~%")$
+printf(stream,tex1(G(x)))$
+printf(stream,"~%\\end{equation}~%")$
 printf(stream,"~%")$
 printf(stream,"\\appendix~%")$
 printf(stream,"~%")$

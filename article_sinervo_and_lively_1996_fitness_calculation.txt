@@ -120,16 +120,22 @@ printf(stream,"\\section{Results}~%")$
 printf(stream,"~%")$
 printf(stream,"Equation $f(x)$ used:~%")$
 printf(stream,"~%")$ 
-printf(stream,tex(F(x),false))$ 
+printf(stream,"\\begin{equation}~%")$
+printf(stream,tex1(F(x)))$
+printf(stream,"~%\\end{equation}~%")$
 printf(stream,"~%")$
 printf(stream,"Equation $g(x)$ is the derivative of $f(x)$ with respect to $x$:~%")$
 printf(stream,"~%")$
-printf(stream,tex(G(x),false))$ 
+printf(stream,"\\begin{equation}~%")$
+printf(stream,tex1(G(x)))$
+printf(stream,"~%\\end{equation}~%")$
 printf(stream,"~%")$
 
 printf(stream,"Equation $h(x,y) = f(x) + g(y)$, which equates to:~%")$
 printf(stream,"~%")$
-printf(stream,tex(H(x,y),false))$ 
+printf(stream,"\\begin{equation}~%")$
+printf(stream,tex1(H(x,y)))$
+printf(stream,"~%\\end{equation}~%")$
 printf(stream,"~%")$
 
 printf(stream,"Plotting $g(x)$:~%")$
